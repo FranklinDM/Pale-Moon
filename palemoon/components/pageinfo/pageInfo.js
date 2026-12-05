@@ -661,7 +661,9 @@ function grabAll(elem)
       else if (val.cssValueType == CSSValue.CSS_VALUE_LIST) {
         // recursively resolve multiple nested CSS value lists
         for (var i = 0; i < val.length; i++)
-          addImgFunc(label, val.item(i));
+          if (val.item(i)) {
+            addImgFunc(label, val.item(i));
+          }
       }
     };
 
