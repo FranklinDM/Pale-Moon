@@ -19,7 +19,6 @@ FINAL_TARGET_FILES['defaults/preferences'] += [
 FINAL_TARGET_FILES['internal-userscripts'] += [
     'bundled-scripts/elementfrompoint-finite-polyfill.user.js',
     'bundled-scripts/getanimations-polyfill.user.js',
-    'bundled-scripts/imagedecode-polyfill.user.js',
     'bundled-scripts/intl-displaynames-polyfill.user.js',
     'bundled-scripts/intl-listformat-polyfill.user.js',
     'bundled-scripts/intl-relativetimeformat-formattoparts-polyfill.user.js',
