@@ -1,7 +1,7 @@
 duckduckgo-palemoon
+yahoo
 mojeek
 bing
 ecosia
 ekoru
 wikipedia
-yahoo
