@@ -52,6 +52,7 @@ parser/html/java/javaparser/
 
 # Ignore the Visual Studio meta directory
 .vs/
+.vscode/
 
 # Python virtualenv artifacts.
 python/psutil/*.so
