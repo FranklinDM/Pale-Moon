@@ -6,13 +6,10 @@ installer:
 	@$(MAKE) -C palemoon/installer installer
 
 package:
-	@$(MAKE) -C palemoon/installer make-archive
+	@$(MAKE) -C palemoon/installer make-package
 
 l10n-package:
 	@$(MAKE) -C palemoon/installer make-langpack
-
-mozpackage:
-	@$(MAKE) -C palemoon/installer
 
 package-compare:
 	@$(MAKE) -C palemoon/installer package-compare
