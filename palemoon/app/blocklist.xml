@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<blocklist lastupdate="1769040000000"
+<blocklist lastupdate="1798272933000"
 xmlns="http://www.mozilla.org/2006/addons-blocklist">
   <emItems>
     <emItem blockID="i545" id="superlrcs@svenyor.net">
@@ -2553,6 +2553,10 @@ xmlns="http://www.mozilla.org/2006/addons-blocklist">
         </targetApplication>  
       </versionRange>
     </emItem>    
+    <emItem blockID="pm121" id="uBlock0@raymondhill.net">
+      <versionRange minVersion="0" maxVersion="*" severity="1">
+      </versionRange>
+    </emItem>
   </emItems>
   <pluginItems>
     <pluginItem blockID="p26">
